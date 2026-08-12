@@ -12,4 +12,6 @@ export default [
   'guiding-bolt',
   'heroism',
   'searing-smite',
+  'find-steed',
+  'zone-of-truth',
 ]
